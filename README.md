@@ -200,3 +200,6 @@ python server.py
 - [ ] Mail automation
 - [ ] Semantic file search
 - [ ] File watchdog
+
+
+<p align="center"><sub>Made by Arkovyx</sub></p>
