@@ -27,7 +27,7 @@ A voice-controlled personal AI assistant that lives where developers work. It au
 - **Linux** (developed and tested on Arch Linux + Hyprland)
 - A working microphone
 - `mpv` (for TTS/audio playback)
-- `notify-send` (tested on swaync for notifications)
+- Notification manager
 - [Python Dependencies](https://github.com/arkovyx/ARK-II/blob/master/requirements.txt)
 ---
 ### Configuration
